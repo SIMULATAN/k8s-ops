@@ -1,3 +1,6 @@
+image:
+  tag: 1.30.3
+
 replicaCount: 3
 
 config:
