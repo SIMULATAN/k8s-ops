@@ -12,7 +12,7 @@ helmCharts:
   releaseName: wakapi
   repo: https://ricristian.github.io/wakapi-helm-chart/
   valuesFile: wakapi.values.yml
-  version: 1.0.22
+  version: 1.0.44
   skipTests: true
 
 patches:

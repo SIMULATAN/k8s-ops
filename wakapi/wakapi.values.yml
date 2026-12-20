@@ -28,6 +28,9 @@ wakapi_config:
       password_secret:
         enabled: true
         name: wakapi-smtp
+  security:
+    # workaround for non-optional chaining that throws otherwise
+    oidc: {}
 
 ingress:
   enabled: true
