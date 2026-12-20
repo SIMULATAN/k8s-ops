@@ -34,19 +34,5 @@ helmCharts:
   version: 2.3.0
   valuesInline:
     scope: namespace
-
-patches:
-  - target:
-      kind: Deployment
-      name: skupper-controller
-    patch: |-
-      - op: add
-        path: /spec/template/spec/containers/0/env/-
-        value:
-          name: SKUPPER_ENABLED_ACCESS_TYPES
-          value: nodeport
-      - op: add
-        path: /spec/template/spec/containers/0/env/-
-        value:
-          name: SKUPPER_CLUSTER_HOST
-          value: "tailscale.main.cloud.simulatan.me"
+    clusterHost: tailscale.main.cloud.simulatan.me
+    enabledAccessTypes: nodeport
