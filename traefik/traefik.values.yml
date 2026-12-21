@@ -7,10 +7,6 @@ providers:
   kubernetesCRD:
     allowCrossNamespace: true
 
-service:
-  externalTrafficPolicy: Local
-  ipFamilyPolicy: "PreferDualStack"
-
 priorityClassName: "system-cluster-critical"
 
 tolerations:
