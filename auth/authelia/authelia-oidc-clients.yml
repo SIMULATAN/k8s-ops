@@ -110,6 +110,22 @@ configMap:
           - groups
         token_endpoint_auth_method: client_secret_post
         userinfo_signed_response_alg: none
+      - client_id: silverbullet
+        client_name: SilverBullet
+        client_secret:
+          path: /secrets/authelia-oidc-secrets/CLIENT_SECRET_SILVERBULLET
+        public: false
+        require_pkce: true
+        pre_configured_consent_duration: 69y
+        authorization_policy: two_factor
+        redirect_uris:
+          - https://knw.simulatan.me/.auth/central/oidc/callback
+        scopes:
+          - openid
+          - profile
+          - email
+        token_endpoint_auth_method: client_secret_post
+        userinfo_signed_response_alg: none
       - client_id: snoty
         client_name: Snoty
         client_secret:
