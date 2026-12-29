@@ -1,0 +1,6 @@
+sidecarConfiguration:
+  image:
+    tag: v0.20.0
+flagdConfiguration:
+  image:
+    tag: v0.20.0

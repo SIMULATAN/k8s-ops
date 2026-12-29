@@ -4,3 +4,4 @@ helmCharts:
     repo: https://open-feature.github.io/open-feature-operator
     version: v0.9.4
     namespace: openfeature-operator
+    valuesFile: openfeature-operator.values.yml
