@@ -5,4 +5,4 @@ serviceMonitor:
   enabled: true
 
 tempo:
-  retention: 7d
+  retention: 72h # 3 days
