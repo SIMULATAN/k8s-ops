@@ -3,3 +3,6 @@ persistence:
 
 serviceMonitor:
   enabled: true
+
+tempo:
+  retention: 7d
