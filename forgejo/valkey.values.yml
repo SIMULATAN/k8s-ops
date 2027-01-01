@@ -1,36 +1,22 @@
-fullnameOverride: valkey
-
-rbac:
-  create: false
-serviceAccount:
-  create: false
-
-haproxy:
-  enabled: false
-
-replicas: 1
-
-image:
-  repository: valkey/valkey
-  tag: 8.1-alpine
-
-auth: true
-existingSecret: valkey
-authKey: password
+auth:
+  enabled: true
+  usersExistingSecret: valkey
+  aclUsers:
+    default:
+      permissions: "~* &* +@all"
+      passwordKey: password
 
 nodeSelector:
   kubernetes.io/hostname: sim-microserv-debian
 
-redis:
-  config:
-    min-replicas-to-write: 0
-  resources:
-    requests:
-      cpu: 50m
-      memory: 50Mi
-    limits:
-      cpu: 200m
-      memory: 100Mi
+resources:
+  requests:
+    cpu: 50m
+    memory: 50Mi
+  limits:
+    cpu: 200m
+    memory: 100Mi
 
-persistentVolume:
+persistence:
+  enabled: true
   size: 100Mi
